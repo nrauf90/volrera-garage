@@ -1,0 +1,26 @@
+<?php
+
+/**
+ * Copy to config.local.php and adjust for your environment.
+ */
+
+return [
+    'app' => [
+        'url' => 'http://localhost:8000',
+        'debug' => true,
+    ],
+    'db' => [
+        'host' => '127.0.0.1',
+        'name' => 'doorstep_auto_care',
+        'user' => 'root',
+        'pass' => '',
+    ],
+    'mail' => [
+        'enabled' => false,
+        'smtp_host' => 'smtp.mailtrap.io',
+        'smtp_port' => 587,
+        'smtp_user' => '',
+        'smtp_pass' => '',
+        'admin_email' => 'admin@volteragarage.com',
+    ],
+];
