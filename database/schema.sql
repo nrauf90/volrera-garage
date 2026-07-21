@@ -1,11 +1,11 @@
 -- Voltera Garage — MySQL schema + seed data
 -- Import: mysql -u root -p < database/schema.sql
 
-CREATE DATABASE IF NOT EXISTS doorstep_auto_care
+CREATE DATABASE IF NOT EXISTS mnritsol_doorstep_auto_care
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE doorstep_auto_care;
+USE mnritsol_doorstep_auto_care;
 
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
